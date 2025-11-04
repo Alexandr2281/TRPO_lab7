@@ -1,0 +1,26 @@
+﻿<Page x:Class="TRPO_lab7.pages.history"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:TRPO_lab7.pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="history">
+
+    <Grid Background="#FFB7D9BF">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <DataGrid Grid.Row="1" Margin="0,10,0,59" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Фирма" Width="*" Binding="{Binding}"/>
+            </DataGrid.Columns>
+            <DataGrid.Items>
+                <sys:String xmlns:sys="clr-namespace:System;assembly=mscorlib">ООО какая нибудь фирма</sys:String>
+            </DataGrid.Items>
+        </DataGrid>
+        <Button Content="отмена" Background="#FF7EDB70" BorderBrush="Black" Margin="0,0,10,5" Grid.Row="1" Click="Button_Click" HorizontalAlignment="Right" Width="100" Height="30" VerticalAlignment="Bottom"/>
+    </Grid>
+</Page>
